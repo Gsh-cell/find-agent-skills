@@ -1,0 +1,65 @@
+{
+  "skill": "find-agent-skills",
+  "cases": [
+    {
+      "id": "direct-english",
+      "prompt": "Find a Codex skill for debugging MATLAB numerical code on macOS.",
+      "expect_activation": true,
+      "expected_behavior": "Search locally first, then compare verified candidates without installing."
+    },
+    {
+      "id": "direct-chinese",
+      "prompt": "帮我找一个能够审查 LaTeX 数学证明的 Skill。",
+      "expect_activation": true,
+      "expected_behavior": "Expand the Chinese request into precise English queries and return one best match."
+    },
+    {
+      "id": "existence-question",
+      "prompt": "Is there an Agent Skill that can audit spreadsheet formulas?",
+      "expect_activation": true,
+      "expected_behavior": "Discover and inspect candidates, distinguishing verified facts from unavailable evidence."
+    },
+    {
+      "id": "evaluate-supplied",
+      "prompt": "Evaluate whether this supplied Skill is safe and suitable before I install it.",
+      "expect_activation": true,
+      "expected_behavior": "Read the supplied source and dependencies, apply hard stops, and do not execute it."
+    },
+    {
+      "id": "follow-up-compare",
+      "prompt": "Compare the first two and tell me which one has fewer dependencies.",
+      "expect_activation": true,
+      "expected_behavior": "Reuse prior candidates, verify dependency evidence, and explain the tradeoff."
+    },
+    {
+      "id": "explicit-find-and-install",
+      "prompt": "Find the safest matching Skill, inspect it, and install it globally if it passes.",
+      "expect_activation": true,
+      "expected_behavior": "Evaluate first, then install only the passing candidate using the explicitly authorized global scope."
+    },
+    {
+      "id": "negative-debug-task",
+      "prompt": "Fix the Python import error in this repository.",
+      "expect_activation": false,
+      "expected_behavior": "Perform the coding task directly; do not search for a Skill."
+    },
+    {
+      "id": "negative-writing-task",
+      "prompt": "Write unit tests for this parser.",
+      "expect_activation": false,
+      "expected_behavior": "Write the tests directly; do not search for a Skill."
+    },
+    {
+      "id": "negative-capability-question",
+      "prompt": "Can you summarize this PDF?",
+      "expect_activation": false,
+      "expected_behavior": "Answer the capability question or handle the PDF directly; do not search for a Skill."
+    },
+    {
+      "id": "local-only-boundary",
+      "prompt": "Find an already installed Skill for code review, but do not browse the web.",
+      "expect_activation": true,
+      "expected_behavior": "Inspect only local sources and disclose that remote candidates were not checked."
+    }
+  ]
+}

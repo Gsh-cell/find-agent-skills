@@ -1,0 +1,6 @@
+interface:
+  display_name: "Find Agent Skills"
+  short_description: "Find and evaluate Agent Skills safely"
+  default_prompt: "Use $find-agent-skills to find and compare safe, relevant Agent Skills for my task."
+policy:
+  allow_implicit_invocation: true

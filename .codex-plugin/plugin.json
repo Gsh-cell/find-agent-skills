@@ -1,0 +1,18 @@
+{
+  "name": "find-agent-skills",
+  "version": "0.1.0",
+  "description": "Find Agent Skills plugin",
+  "author": {
+    "name": "Gsh-cell"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Find Agent Skills",
+    "shortDescription": "Find and evaluate Agent Skills safely.",
+    "longDescription": "Search local and public Agent Skills, inspect primary files, compare fit and risk, and recommend a verified match without installing it automatically.",
+    "developerName": "Gsh-cell",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Find and compare trustworthy Agent Skills for my task."
+  }
+}
